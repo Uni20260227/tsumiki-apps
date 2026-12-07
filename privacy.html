@@ -28,7 +28,7 @@
       <section class="band" aria-labelledby="privacy-title">
         <div class="wrap">
           <h1 id="privacy-title">プライバシーポリシー</h1>
-          <p>最終更新日：2026年12月4日</p>
+          <p>最終更新日：2026年12月7日</p>
           <div class="content-block">
             <h2>共通の方針</h2>
             <ul>
@@ -44,11 +44,15 @@
       <section id="anymac" class="band app-support">
         <div class="wrap">
           <h2>AnyMac</h2>
-          <p>ベータ準備中のアプリです。</p>
           <ul>
-            <li>Mac につなぐための情報は、お使いの端末と、Apple が提供するご自身のアカウントの保存領域にだけ保存されます。開発者が見ることはできません。</li>
-            <li>画面と操作のやり取りは、ご自身の iPhone / iPad と Mac のあいだで行われます。開発者が受け取ることはありません。</li>
-            <li>カメラは、QR コードを読み取るときだけ使います。</li>
+            <li>Mac を見つけてつなぐための情報（Mac の名前、ネットワークアドレス、接続の要求、ペアリング用の公開鍵）は、お使いの端末と、ご自身の iCloud の保存領域にだけ保存されます。開発者が見ることはできません。</li>
+            <li>画面・音・キーボードやポインタの操作は、ご自身の iPhone / iPad と Mac のあいだで、暗号化した接続で直接やり取りします。開発者のサーバーは通りません。</li>
+            <li>端末から Mac に送る文章と、「Macからコピー」で受け取る内容は、QR コードでのペアリング時に交換した鍵で暗号化してから iCloud を通します。Apple を含め、ご自身の端末以外は中身を読めません。</li>
+            <li>Mac のログインパスワードは、端末のキーチェーンにだけ保存されます。</li>
+            <li>インターネット側から見た自分のアドレスを調べるため、STUN サーバー（Google、Cloudflare）に小さな問い合わせを送ります。伝わるのは端末の IP アドレスとポート番号だけです。</li>
+            <li>カメラは、QR コードを読み取るときだけ使います。画像は保存も送信もしません。</li>
+            <li>Mac 版は、接続中に Mac の音を iPhone / iPad で鳴らすため、音声を取り込みます。音声はご自身の端末にだけ送ります。</li>
+            <li>Tailscale での接続を選んだ場合、その通信には Tailscale の方針が適用されます。</li>
             <li>診断ログは端末の中にだけあり、ご自身で共有したときだけ外に出ます。</li>
           </ul>
         </div>
@@ -81,7 +85,7 @@
         <section class="band" aria-labelledby="en-privacy-title">
           <div class="wrap">
             <h2 id="en-privacy-title">Privacy Policy</h2>
-            <p>Last updated: December 4, 2026</p>
+            <p>Last updated: December 7, 2026</p>
             <div class="content-block">
               <h3>Our policy</h3>
               <ul>
@@ -97,11 +101,15 @@
         <section id="en-anymac" class="band app-support">
           <div class="wrap">
             <h2>AnyMac</h2>
-            <p>This app is in preparation for beta.</p>
             <ul>
-              <li>The information used to connect to your Mac is stored only on your devices and in your own account storage provided by Apple. The developer cannot see it.</li>
-              <li>Screen and input data are exchanged between your own iPhone / iPad and your Mac. The developer does not receive them.</li>
-              <li>The camera is used only to scan QR codes.</li>
+              <li>The information used to find and connect to your Mac (the Mac's name, network addresses, connection requests and the pairing public key) is stored only on your devices and in your own iCloud storage. The developer cannot see it.</li>
+              <li>Screen, sound, keyboard and pointer input travel directly between your own iPhone / iPad and your Mac over an encrypted connection. They do not pass through any developer server.</li>
+              <li>Text you send from a device to the Mac, and what you receive with "Copy from Mac", is encrypted with keys exchanged during QR pairing before it passes through iCloud. No one but your own devices, Apple included, can read it.</li>
+              <li>Your Mac login password is stored only in the device's Keychain.</li>
+              <li>To learn its address as seen from the internet, the app sends a small query to STUN servers (Google, Cloudflare). They receive only the device's IP address and port.</li>
+              <li>The camera is used only to scan QR codes. Images are neither saved nor sent.</li>
+              <li>The Mac app captures audio to play the Mac's sound on your iPhone / iPad during a session. The audio goes only to your own device.</li>
+              <li>If you choose to connect through Tailscale, Tailscale's policy applies to that traffic.</li>
               <li>Diagnostic logs stay on your device and leave it only when you choose to share them.</li>
             </ul>
           </div>
