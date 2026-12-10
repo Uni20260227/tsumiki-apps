@@ -28,7 +28,7 @@
       <section class="band" aria-labelledby="privacy-title">
         <div class="wrap">
           <h1 id="privacy-title">プライバシーポリシー</h1>
-          <p>最終更新日：2026年12月7日</p>
+          <p>最終更新日：2026年12月10日</p>
           <div class="content-block">
             <h2>共通の方針</h2>
             <ul>
@@ -47,7 +47,7 @@
           <ul>
             <li>Mac を見つけてつなぐための情報（Mac の名前、ネットワークアドレス、接続の要求、ペアリング用の公開鍵）は、お使いの端末と、ご自身の iCloud の保存領域にだけ保存されます。開発者が見ることはできません。</li>
             <li>画面・音・キーボードやポインタの操作は、ご自身の iPhone / iPad と Mac のあいだで、暗号化した接続で直接やり取りします。開発者のサーバーは通りません。</li>
-            <li>端末から Mac に送る文章と、「Macからコピー」で受け取る内容は、QR コードでのペアリング時に交換した鍵で暗号化してから iCloud を通します。Apple を含め、ご自身の端末以外は中身を読めません。</li>
+            <li>端末から Mac に送る文章と、「Macからコピー」で受け取る内容は、AnyMac 独自の接続（QUIC）で操作している間は、端末と Mac の間の暗号化された直接の接続（TLS 1.3）で送り、iCloud には置きません。それ以外のときは、QR コードでのペアリング時に交換した鍵で暗号化してから iCloud を通します。どちらの場合も、Apple を含め、ご自身の端末以外は中身を読めません。</li>
             <li>Mac のログインパスワードは、端末のキーチェーンにだけ保存されます。</li>
             <li>インターネット側から見た自分のアドレスを調べるため、STUN サーバー（Google、Cloudflare）に小さな問い合わせを送ります。伝わるのは端末の IP アドレスとポート番号だけです。</li>
             <li>カメラは、QR コードを読み取るときだけ使います。画像は保存も送信もしません。</li>
@@ -85,7 +85,7 @@
         <section class="band" aria-labelledby="en-privacy-title">
           <div class="wrap">
             <h2 id="en-privacy-title">Privacy Policy</h2>
-            <p>Last updated: December 7, 2026</p>
+            <p>Last updated: December 10, 2026</p>
             <div class="content-block">
               <h3>Our policy</h3>
               <ul>
@@ -104,7 +104,7 @@
             <ul>
               <li>The information used to find and connect to your Mac (the Mac's name, network addresses, connection requests and the pairing public key) is stored only on your devices and in your own iCloud storage. The developer cannot see it.</li>
               <li>Screen, sound, keyboard and pointer input travel directly between your own iPhone / iPad and your Mac over an encrypted connection. They do not pass through any developer server.</li>
-              <li>Text you send from a device to the Mac, and what you receive with "Copy from Mac", is encrypted with keys exchanged during QR pairing before it passes through iCloud. No one but your own devices, Apple included, can read it.</li>
+              <li>Text you send from a device to the Mac, and what you receive with "Copy from Mac", travels over the encrypted direct connection between your device and your Mac (TLS 1.3) while you are connected over AnyMac's own route (QUIC), and is not stored in iCloud. Otherwise it is encrypted with keys exchanged during QR pairing before it passes through iCloud. Either way, no one but your own devices, Apple included, can read it.</li>
               <li>Your Mac login password is stored only in the device's Keychain.</li>
               <li>To learn its address as seen from the internet, the app sends a small query to STUN servers (Google, Cloudflare). They receive only the device's IP address and port.</li>
               <li>The camera is used only to scan QR codes. Images are neither saved nor sent.</li>
