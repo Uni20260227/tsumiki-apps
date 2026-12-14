@@ -3,7 +3,7 @@
 App Store Connect の Support URL 用の静的サイト（HTML と CSS だけ）。
 
 - `index.html`：アプリ一覧・Tsumiki Appsについて
-- `anymac.html`：AnyMac
+- `anydeck.html`：AnyDeck
 - `vidcanvas.html`：VidCanvas
 - `stickyhub.html`：StickyHub
 - `support.html`：お問い合わせ・よくある質問
@@ -24,9 +24,9 @@ GitHub Pages にこのフォルダの中身をそのまま置けば動く（未�
 
 ## 画像
 
-AnyMac / VidCanvas / StickyHubの画像は `images/` に配置済みです。
+AnyDeck / VidCanvas / StickyHubの画像は `images/` に配置済みです。
 
-- `icon-anymac.png`（配置済み。トップとAnyMacページで使用）
+- `icon-anymac.png`（配置済み。トップとAnyDeckページで使用）
 - `icon-vidcanvas.png`
 - `icon-stickyhub.png`
 - `vidcanvas-1.png`
@@ -38,7 +38,7 @@ AnyMac / VidCanvas / StickyHubの画像は `images/` に配置済みです。
 
 - `stickyhub-1.png`〜`stickyhub-5.png`（StickyHubのApp Storeスクリーンショット）
 
-AnyMacの画面写真用に、`anymac.html` のヒーロー内にコメントで囲んだ `<img>` を用意しています。`images/anymac-1.png` を配置し、案内文と画像を囲むコメントを外して、`width` / `height` を実際の画像寸法に更新してください。画面写真を表示すると、同じ枠の装飾図は非表示になります。
+AnyDeckの画面写真用に、`anydeck.html` のヒーロー内にコメントで囲んだ `<img>` を用意しています。`images/anymac-1.png` を配置し、案内文と画像を囲むコメントを外して、`width` / `height` を実際の画像寸法に更新してください。画面写真を表示すると、同じ枠の装飾図は非表示になります。
 
 スクリーンショットは元の縦横比で表示します。画像を差し替えて寸法が変わる場合は、HTMLの `width` / `height` も更新してください。
 
@@ -61,7 +61,7 @@ AnyMacの画面写真用に、`anymac.html` のヒーロー内にコメントで
 
 ## 作った人から
 
-各アプリページの特徴カードの直後に表示しています。`anymac.html`、`vidcanvas.html`、`stickyhub.html` の `<p class="maker-note">` 内のコメントを、本人の一言に置き換えてください。文章を入れると「準備中」と破線の枠が自動で消えます。
+各アプリページの特徴カードの直後に表示しています。`anydeck.html`、`vidcanvas.html`、`stickyhub.html` の `<p class="maker-note">` 内のコメントを、本人の一言に置き換えてください。文章を入れると「準備中」と破線の枠が自動で消えます。
 
 ## 文言を直すとき
 
