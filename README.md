@@ -6,6 +6,7 @@ App Store Connect の Support URL 用の静的サイト（HTML と CSS だけ）
 - `anydeck.html`：AnyDeck
 - `vidcanvas.html`：VidCanvas
 - `stickyhub.html`：StickyHub
+- `viddeck.html`：VidDeck
 - `support.html`：お問い合わせ・よくある質問
 - `style.css`：見た目（スマホ・PC 両対応）
 

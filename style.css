@@ -276,3 +276,11 @@ img[src="images/icon-anymac.png"] { border-radius: 22%; }
 .privacy-policy ul { list-style: disc; margin: 20px 0 0; padding-left: 1.5em; }
 .privacy-policy li + li { margin-top: 12px; }
 .privacy-policy #en { border-top: 1px solid var(--border); }
+
+/* VidDeck */
+.viddeck { --accent: #0f6b74; --surface: #dcecee; --border: #c3d6d9; background: #edf5f6; color: var(--text); }
+.entry-card.viddeck { grid-column: 1 / -1; }
+.viddeck .app-icon { border-radius: 22px; }
+@media (max-width: 680px) {
+  .viddeck .feature-grid, .viddeck .steps, .viddeck .checklist { grid-template-columns: 1fr; }
+}
